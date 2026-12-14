@@ -17,7 +17,7 @@ class About:
     currently = "finishing the projects I already started"
 ```
 
-I build web apps and small tools, and I'm interested in security and AI tooling. I like understanding how things work under the hood, and I'm still learning more every month.
+I'm a software engineer based in Ankara. Most of my work is web apps and backend stuff, and in my spare time I mess around with security tools and anything that makes working with LLMs less annoying. I'd rather read the docs, break something and fix it than follow a tutorial step by step.
 
 ## Programming Languages
 
