@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:161b22,100:1f6feb&height=220&section=header&text=Mohammed%20Alduais&fontSize=54&fontColor=ffffff&fontAlignY=42&desc=Software%20Engineer%20%C2%B7%20Ankara%2C%20Turkey&descSize=20&descAlignY=64&descColor=c9d1d9" alt="Mohammed Alduais" width="100%" />
+  <img src="banner.svg" alt="Mohammed Alduais" width="100%" />
 </p>
 
 <p align="center">
