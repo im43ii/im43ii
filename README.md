@@ -11,15 +11,35 @@
 
 ```python
 class Mohammed:
+    name = "Mohammed Alduais"
     role = "Software Engineer"
     location = "Ankara, Turkey"
+    languages = ["Arabic", "English"]
     interests = ["backend", "security", "LLM tooling"]
+    learning = ["system design", "cybersecurity", "AI engineering"]
 
     def working_on(self):
         return "finishing what I already started"
 
     def philosophy(self):
         return "build it, break it, fix it"
+
+    def approach(self):
+        return [
+            "read the docs first",
+            "keep it simple",
+            "ship something small, then improve it",
+        ]
+
+    def goals(self):
+        return [
+            "become a stronger engineer every year",
+            "build tools other people actually use",
+            "contribute to open source",
+        ]
+
+    def open_to(self):
+        return "collaboration, ideas, and good conversations"
 ```
 
 I'm a software engineer based in Ankara. Most of my work is web apps and backend stuff, and in my spare time I mess around with security tools and anything that makes working with LLMs less annoying. I'd rather read the docs, break something and fix it than follow a tutorial step by step.
