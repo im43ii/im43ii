@@ -1,6 +1,9 @@
 <p align="center">
-  <img src="banner.svg" alt="Mohammed Alduais" width="100%" />
+  <a href="https://github.com/im43ii"><img src="banner.svg" alt="" width="100%" /></a>
 </p>
+
+<h1 align="center">Mohammed Alduais</h1>
+<p align="center">Software Engineer · Ankara, Turkey</p>
 
 <p align="center">
   <a href="https://github.com/im43ii"><img src="https://komarev.com/ghpvc/?username=im43ii&style=flat-square&color=0e75b6" alt="profile views" /></a>

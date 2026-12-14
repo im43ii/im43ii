@@ -1,18 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="160" viewBox="0 0 900 160">
   <defs>
     <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0d1117"/>
       <stop offset="1" stop-color="#1c3a6b"/>
     </linearGradient>
   </defs>
-  <rect width="900" height="220" rx="10" fill="url(#g)"/>
+  <rect width="900" height="160" rx="10" fill="url(#g)"/>
   <g stroke="#58a6ff" stroke-opacity="0.12" stroke-width="2">
-    <line x1="560" y1="230" x2="760" y2="-10"/>
-    <line x1="620" y1="230" x2="820" y2="-10"/>
-    <line x1="680" y1="230" x2="880" y2="-10"/>
-    <line x1="740" y1="230" x2="940" y2="-10"/>
+    <line x1="560" y1="170" x2="760" y2="-10"/>
+    <line x1="620" y1="170" x2="820" y2="-10"/>
+    <line x1="680" y1="170" x2="880" y2="-10"/>
+    <line x1="740" y1="170" x2="940" y2="-10"/>
   </g>
-  <text x="450" y="105" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="52" font-weight="700" fill="#ffffff">Mohammed Alduais</text>
-  <rect x="330" y="122" width="240" height="2" fill="#58a6ff" opacity="0.7"/>
-  <text x="450" y="160" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="22" fill="#c9d1d9">Software Engineer · Ankara, Turkey</text>
 </svg>
