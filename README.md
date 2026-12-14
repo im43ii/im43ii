@@ -15,7 +15,7 @@ class Mohammed:
     name = "Mohammed Alduais"
     role = "Software Engineer"
     location = "Ankara, Turkey"
-    languages = ["Arabic", "English"]
+    languages = ["Arabic", "English", "Turkish"]
     interests = ["backend", "security", "LLM tooling"]
     learning = ["system design", "cybersecurity", "AI engineering"]
 
