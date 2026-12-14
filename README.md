@@ -17,16 +17,7 @@ class About:
     currently = "finishing the projects I already started"
 ```
 
-I build web apps and small tools, and I'm interested in security and AI tooling.
-
----
-
-## Projects
-
-- [**SecureShield**](https://github.com/im43ii/SecureShield) · Python
-- [**TrustVerify**](https://github.com/im43ii/TrustVerify) · Python
-- [**tokenlens-mcp**](https://github.com/im43ii/tokenlens-mcp) · TypeScript
-- [**tokenlens-extension**](https://github.com/im43ii/tokenlens-extension) · JavaScript
+I build web apps and small tools, and I'm interested in security and AI tooling. I like understanding how things work under the hood, and I'm still learning more every month.
 
 ---
 
