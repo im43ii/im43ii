@@ -2,7 +2,7 @@
 <p align="center">Software engineer · Ankara, Turkey</p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=im43ii&style=flat-square&color=0e75b6" alt="profile views" />
+  <a href="https://github.com/im43ii"><img src="https://komarev.com/ghpvc/?username=im43ii&style=flat-square&color=0e75b6" alt="profile views" /></a>
 </p>
 
 ---
