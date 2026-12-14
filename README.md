@@ -1,5 +1,6 @@
-<h1 align="center">Mohammed Alduais</h1>
-<p align="center">Software engineer · Ankara, Turkey</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:161b22,100:1f6feb&height=220&section=header&text=Mohammed%20Alduais&fontSize=54&fontColor=ffffff&fontAlignY=42&desc=Software%20Engineer%20%C2%B7%20Ankara%2C%20Turkey&descSize=20&descAlignY=64&descColor=c9d1d9" alt="Mohammed Alduais" width="100%" />
+</p>
 
 <p align="center">
   <a href="https://github.com/im43ii"><img src="https://komarev.com/ghpvc/?username=im43ii&style=flat-square&color=0e75b6" alt="profile views" /></a>
